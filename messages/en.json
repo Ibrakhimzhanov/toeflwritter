@@ -1,0 +1,273 @@
+{
+  "common": {
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "learnMore": "Learn more"
+  },
+  "nav": {
+    "home": "Home",
+    "check": "Check Essay",
+    "topics": "Topics",
+    "pricing": "Pricing",
+    "dashboard": "Dashboard"
+  },
+  "landing": {
+    "hero": {
+      "title": "Get Ready for TOEFL Writing in 7 Days",
+      "subtitle": "AI-powered essay checker with instant feedback based on official TOEFL scoring criteria",
+      "cta": "Check My Essay Free",
+      "ctaSecondary": "View Pricing",
+      "freeToTry": "Free to try",
+      "noCreditCard": "No credit card required",
+      "instantResults": "Instant results"
+    },
+    "benefits": {
+      "title": "Why Choose TOEFLWrite?",
+      "instant": {
+        "title": "Instant Score",
+        "description": "Get your estimated TOEFL Writing score in seconds, not days"
+      },
+      "detailed": {
+        "title": "Detailed Feedback",
+        "description": "Understand exactly what to improve with specific suggestions"
+      },
+      "progress": {
+        "title": "Track Progress",
+        "description": "See your writing skills improve over time with analytics"
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Paste Your Essay",
+        "description": "Copy and paste your TOEFL essay into our checker"
+      },
+      "step2": {
+        "title": "Get AI Analysis",
+        "description": "Our AI evaluates your essay using official TOEFL criteria"
+      },
+      "step3": {
+        "title": "Improve Your Score",
+        "description": "Follow personalized suggestions to boost your score"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": {
+        "question": "How accurate is the score?",
+        "answer": "Our AI is trained on thousands of TOEFL essays and scoring guidelines. While no automated system is perfect, our scores typically align within 2-3 points of official TOEFL scores."
+      },
+      "q2": {
+        "question": "Can I check both Integrated and Independent essays?",
+        "answer": "Yes! We support both TOEFL Writing task types with specific evaluation criteria for each."
+      },
+      "q3": {
+        "question": "How many free checks do I get?",
+        "answer": "You get 1 free check without registration. After signing up, you get 3 free checks. Unlimited checks are available with our paid plans."
+      },
+      "q4": {
+        "question": "Is my essay data safe?",
+        "answer": "Absolutely. We take privacy seriously. Your essays are encrypted and never shared with third parties."
+      }
+    },
+    "cta": {
+      "title": "Ready to Improve Your TOEFL Writing?",
+      "subtitle": "Join thousands of students who improved their scores with TOEFLWrite",
+      "button": "Start Free Check"
+    }
+  },
+  "check": {
+    "title": "Check Your Essay",
+    "subtitle": "Paste your TOEFL essay below and get instant AI-powered feedback",
+    "essayType": "Essay Type",
+    "integrated": "Integrated Writing",
+    "independent": "Independent Writing",
+    "placeholder": "Paste your TOEFL essay here...\n\nMinimum 150 words recommended for accurate scoring.",
+    "wordCount": "{count} words",
+    "submit": "Check My Essay",
+    "checking": "Analyzing your essay..."
+  },
+  "results": {
+    "title": "Your Results",
+    "subtitle": "Essay analyzed: {wordCount} words",
+    "overallScore": "Overall Score",
+    "outOf": "out of 30",
+    "breakdown": "Score Breakdown",
+    "development": "Development",
+    "developmentDesc": "Ideas, examples, and explanations",
+    "organization": "Organization",
+    "organizationDesc": "Structure, transitions, and flow",
+    "language": "Language Use",
+    "languageDesc": "Vocabulary and sentence variety",
+    "mechanics": "Mechanics",
+    "mechanicsDesc": "Grammar, spelling, and punctuation",
+    "mistakes": "Mistakes Found",
+    "mistakesDesc": "Areas that need correction",
+    "improvements": "How to Improve",
+    "improvementsDesc": "Specific suggestions for better score",
+    "strengths": "What You Did Well",
+    "strengthsDesc": "Keep doing these things",
+    "original": "Original",
+    "correction": "Correction",
+    "checkAnother": "Check Another Essay",
+    "backToCheck": "Back to Check",
+    "downloadPdf": "Download PDF",
+    "share": "Share",
+    "quickStats": "Quick Stats",
+    "wordCount": "Word Count",
+    "mistakesFound": "Mistakes Found",
+    "strengthsIdentified": "Strengths",
+    "notFound": "Result Not Found",
+    "notFoundDescription": "This essay result could not be found. It may have expired or been deleted.",
+    "ctaTitle": "Unlock Full Feedback",
+    "ctaDescription": "Sign up to see detailed analysis, all mistakes, and personalized improvement tips",
+    "createAccount": "Create Free Account",
+    "viewPricing": "View Plans",
+    "unlock": {
+      "title": "Unlock Full Results",
+      "description": "Sign up or subscribe to see detailed feedback, mistake analysis, and personalized improvement suggestions.",
+      "cta": "Create Free Account",
+      "viewPricing": "View Pricing Plans",
+      "hasAccount": "Already have an account?",
+      "login": "Log in"
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that fits your TOEFL preparation needs",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "forever",
+      "description": "Perfect for trying out",
+      "features": [
+        "3 essay checks",
+        "Full feedback on each check",
+        "Score breakdown by criteria",
+        "Basic improvement tips"
+      ],
+      "cta": "Get Started"
+    },
+    "weekly": {
+      "name": "Weekly",
+      "price": "$7.99",
+      "period": "per week",
+      "description": "Intensive preparation",
+      "features": [
+        "Unlimited essay checks",
+        "Detailed mistake analysis",
+        "Progress tracking",
+        "Priority support"
+      ],
+      "cta": "Start 3-Day Free Trial",
+      "popular": "Most Popular"
+    },
+    "yearly": {
+      "name": "Yearly",
+      "price": "$29.99",
+      "period": "per year",
+      "description": "Best value for long-term prep",
+      "features": [
+        "Everything in Weekly",
+        "Save 70% vs weekly",
+        "Bonus: TOEFL Writing Tips PDF",
+        "Priority email support"
+      ],
+      "cta": "Start 3-Day Free Trial",
+      "bestValue": "Best Value"
+    },
+    "trial": "3-day free trial, cancel anytime",
+    "guarantee": "100% satisfaction guarantee"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {name}!",
+    "stats": {
+      "checksRemaining": "Checks Remaining",
+      "totalChecks": "Total Essays Checked",
+      "averageScore": "Average Score",
+      "unlimited": "Unlimited"
+    },
+    "history": {
+      "title": "Essay History",
+      "empty": "No essays checked yet. Start your first check!",
+      "date": "Date",
+      "type": "Type",
+      "score": "Score",
+      "view": "View"
+    }
+  },
+  "topics": {
+    "title": "Practice Topics",
+    "subtitle": "Practice with real TOEFL-style writing prompts",
+    "filter": {
+      "all": "All Topics",
+      "integrated": "Integrated",
+      "independent": "Independent"
+    },
+    "difficulty": {
+      "all": "All Levels",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "startWriting": "Start Writing",
+    "topicsCount": "{count} topics available"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Log in to continue your TOEFL preparation",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Log In",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up"
+    },
+    "signup": {
+      "title": "Create Your Account",
+      "subtitle": "Start improving your TOEFL Writing score today",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log in",
+      "terms": "By signing up, you agree to our Terms and Privacy Policy"
+    },
+    "forgotPassword": {
+      "title": "Reset Your Password",
+      "subtitle": "Enter your email and we will send you a reset link",
+      "email": "Email",
+      "submit": "Send Reset Link",
+      "success": "Check your email",
+      "successDesc": "We sent a password reset link to your email. Please check your inbox.",
+      "backToLogin": "Back to Login",
+      "remembered": "Remember your password?",
+      "loginLink": "Log in"
+    }
+  },
+  "footer": {
+    "description": "AI-powered TOEFL Writing checker to help you achieve your target score.",
+    "links": {
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal"
+    },
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© {year} TOEFLWrite. All rights reserved."
+  }
+}

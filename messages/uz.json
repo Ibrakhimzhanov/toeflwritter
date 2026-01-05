@@ -1,0 +1,273 @@
+{
+  "common": {
+    "login": "Kirish",
+    "signup": "Ro'yxatdan o'tish",
+    "logout": "Chiqish",
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "submit": "Yuborish",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "learnMore": "Batafsil"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "check": "Insho tekshirish",
+    "topics": "Mavzular",
+    "pricing": "Narxlar",
+    "dashboard": "Shaxsiy kabinet"
+  },
+  "landing": {
+    "hero": {
+      "title": "TOEFL Writing uchun 7 kunda tayyorlaning",
+      "subtitle": "Rasmiy TOEFL mezonlari asosida sun'iy intellekt bilan insho tekshirish",
+      "cta": "Inshoni bepul tekshirish",
+      "ctaSecondary": "Narxlarni ko'rish",
+      "freeToTry": "Bepul sinab ko'ring",
+      "noCreditCard": "Karta talab qilinmaydi",
+      "instantResults": "Tezkor natijalar"
+    },
+    "benefits": {
+      "title": "Nega TOEFLWrite?",
+      "instant": {
+        "title": "Tezkor natija",
+        "description": "TOEFL Writing balingizni soniyalarda oling"
+      },
+      "detailed": {
+        "title": "Batafsil tahlil",
+        "description": "Nimani yaxshilash kerakligini aniq biling"
+      },
+      "progress": {
+        "title": "Taraqqiyotni kuzating",
+        "description": "Yozish ko'nikmalaringiz yaxshilanishini kuzating"
+      }
+    },
+    "howItWorks": {
+      "title": "Qanday ishlaydi",
+      "step1": {
+        "title": "Inshoni joylashtiring",
+        "description": "TOEFL inshongizni nusxalab qo'ying"
+      },
+      "step2": {
+        "title": "AI tahlili",
+        "description": "Sun'iy intellekt rasmiy mezonlar bo'yicha baholaydi"
+      },
+      "step3": {
+        "title": "Natijani yaxshilang",
+        "description": "Shaxsiy tavsiyalarga amal qiling"
+      }
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "q1": {
+        "question": "Baho qanchalik aniq?",
+        "answer": "Bizning AI minglab TOEFL insholari asosida o'qitilgan. Baholar odatda rasmiy natijalar bilan 2-3 ball farq qiladi."
+      },
+      "q2": {
+        "question": "Ikkala turdagi inshoni tekshirish mumkinmi?",
+        "answer": "Ha! Integrated va Independent Writing uchun maxsus mezonlar mavjud."
+      },
+      "q3": {
+        "question": "Nechta bepul tekshirish bor?",
+        "answer": "Ro'yxatdan o'tmasdan 1 ta. Ro'yxatdan o'tgandan so'ng 3 ta bepul. Cheksiz — pullik tariflarda."
+      },
+      "q4": {
+        "question": "Ma'lumotlarim xavfsizmi?",
+        "answer": "Albatta. Insholaringiz shifrlangan va uchinchi tomonlarga berilmaydi."
+      }
+    },
+    "cta": {
+      "title": "TOEFL Writing ni yaxshilashga tayyormisiz?",
+      "subtitle": "Minglab talabalar qatoriga qo'shiling",
+      "button": "Bepul boshlash"
+    }
+  },
+  "check": {
+    "title": "Inshoni tekshirish",
+    "subtitle": "TOEFL inshongizni joylashtiring va tezkor AI-tahlil oling",
+    "essayType": "Insho turi",
+    "integrated": "Integrated Writing",
+    "independent": "Independent Writing",
+    "placeholder": "TOEFL inshongizni bu yerga joylashtiring...\n\nAniq baho uchun kamida 150 so'z tavsiya etiladi.",
+    "wordCount": "{count} so'z",
+    "submit": "Inshoni tekshirish",
+    "checking": "Inshongiz tahlil qilinmoqda..."
+  },
+  "results": {
+    "title": "Natijalaringiz",
+    "subtitle": "Tahlil qilindi: {wordCount} so'z",
+    "overallScore": "Umumiy ball",
+    "outOf": "30 dan",
+    "breakdown": "Mezonlar bo'yicha",
+    "development": "Rivojlantirish",
+    "developmentDesc": "Fikrlar, misollar va tushuntirishlar",
+    "organization": "Tashkil etish",
+    "organizationDesc": "Tuzilma, o'tishlar va mantiq",
+    "language": "Til",
+    "languageDesc": "Lug'at va gap xilma-xilligi",
+    "mechanics": "Mexanika",
+    "mechanicsDesc": "Grammatika, imlo va tinish belgilari",
+    "mistakes": "Topilgan xatolar",
+    "mistakesDesc": "Tuzatish kerak bo'lgan joylar",
+    "improvements": "Qanday yaxshilash",
+    "improvementsDesc": "Aniq tavsiyalar",
+    "strengths": "Kuchli tomonlar",
+    "strengthsDesc": "Shunday davom eting",
+    "original": "Asl",
+    "correction": "Tuzatish",
+    "checkAnother": "Boshqa inshoni tekshirish",
+    "backToCheck": "Tekshiruvga qaytish",
+    "downloadPdf": "PDF yuklash",
+    "share": "Ulashish",
+    "quickStats": "Qisqa statistika",
+    "wordCount": "So'zlar soni",
+    "mistakesFound": "Topilgan xatolar",
+    "strengthsIdentified": "Kuchli tomonlar",
+    "notFound": "Natija topilmadi",
+    "notFoundDescription": "Bu natija topilmadi. Muddati o'tgan yoki o'chirilgan bo'lishi mumkin.",
+    "ctaTitle": "To'liq tahlilni ochish",
+    "ctaDescription": "Batafsil tahlil va tavsiyalarni ko'rish uchun ro'yxatdan o'ting",
+    "createAccount": "Bepul akkount yaratish",
+    "viewPricing": "Narxlarni ko'rish",
+    "unlock": {
+      "title": "To'liq natijalarni ochish",
+      "description": "Batafsil tahlil, xatolar tahlili va shaxsiy tavsiyalarni ko'rish uchun ro'yxatdan o'ting yoki obuna bo'ling.",
+      "cta": "Bepul hisob yaratish",
+      "viewPricing": "Narxlarni ko'rish",
+      "hasAccount": "Hisobingiz bormi?",
+      "login": "Kirish"
+    }
+  },
+  "pricing": {
+    "title": "Oddiy va tushunarli narxlar",
+    "subtitle": "TOEFL tayyorgarligingiz uchun mos rejani tanlang",
+    "free": {
+      "name": "Bepul",
+      "price": "$0",
+      "period": "doimo",
+      "description": "Sinab ko'rish uchun",
+      "features": [
+        "3 ta insho tekshirish",
+        "Har bir insho uchun to'liq tahlil",
+        "Mezonlar bo'yicha ball",
+        "Asosiy tavsiyalar"
+      ],
+      "cta": "Boshlash"
+    },
+    "weekly": {
+      "name": "Haftalik",
+      "price": "$7.99",
+      "period": "haftasiga",
+      "description": "Intensiv tayyorgarlik",
+      "features": [
+        "Cheksiz tekshirish",
+        "Batafsil xato tahlili",
+        "Taraqqiyotni kuzatish",
+        "Ustuvor yordam"
+      ],
+      "cta": "3 kun bepul sinash",
+      "popular": "Mashhur"
+    },
+    "yearly": {
+      "name": "Yillik",
+      "price": "$29.99",
+      "period": "yiliga",
+      "description": "Eng yaxshi narx",
+      "features": [
+        "Haftalikdagi hamma narsa",
+        "70% tejash",
+        "Bonus: TOEFL maslahatlari PDF",
+        "Ustuvor yordam"
+      ],
+      "cta": "3 kun bepul sinash",
+      "bestValue": "Eng yaxshi narx"
+    },
+    "trial": "3 kun bepul, istalgan vaqtda bekor qilish",
+    "guarantee": "Pulni qaytarish kafolati"
+  },
+  "dashboard": {
+    "title": "Shaxsiy kabinet",
+    "welcome": "Xush kelibsiz, {name}!",
+    "stats": {
+      "checksRemaining": "Qolgan tekshiruvlar",
+      "totalChecks": "Jami tekshirilgan",
+      "averageScore": "O'rtacha ball",
+      "unlimited": "Cheksiz"
+    },
+    "history": {
+      "title": "Tekshirish tarixi",
+      "empty": "Hali tekshirilgan insho yo'q. Birinchisini boshlang!",
+      "date": "Sana",
+      "type": "Tur",
+      "score": "Ball",
+      "view": "Ko'rish"
+    }
+  },
+  "topics": {
+    "title": "Mashq mavzulari",
+    "subtitle": "Haqiqiy TOEFL mavzulari bilan mashq qiling",
+    "filter": {
+      "all": "Barcha mavzular",
+      "integrated": "Integrated",
+      "independent": "Independent"
+    },
+    "difficulty": {
+      "all": "Barcha darajalar",
+      "easy": "Oson",
+      "medium": "O'rta",
+      "hard": "Qiyin"
+    },
+    "startWriting": "Yozishni boshlash",
+    "topicsCount": "{count} mavzu mavjud"
+  },
+  "auth": {
+    "login": {
+      "title": "Xush kelibsiz",
+      "subtitle": "Tayyorgarlikni davom ettirish uchun kiring",
+      "email": "Email",
+      "password": "Parol",
+      "submit": "Kirish",
+      "forgotPassword": "Parolni unutdingizmi?",
+      "noAccount": "Akkauntingiz yo'qmi?",
+      "signupLink": "Ro'yxatdan o'tish"
+    },
+    "signup": {
+      "title": "Akkount yaratish",
+      "subtitle": "Bugun TOEFL Writing ni yaxshilashni boshlang",
+      "name": "To'liq ism",
+      "email": "Email",
+      "password": "Parol",
+      "confirmPassword": "Parolni tasdiqlang",
+      "submit": "Akkount yaratish",
+      "hasAccount": "Allaqachon akkauntingiz bormi?",
+      "loginLink": "Kirish",
+      "terms": "Ro'yxatdan o'tib, Shartlar va Maxfiylik siyosatiga rozilik bildirasiz"
+    },
+    "forgotPassword": {
+      "title": "Parolni tiklash",
+      "subtitle": "Emailingizni kiriting va biz sizga tiklash havolasini yuboramiz",
+      "email": "Email",
+      "submit": "Havola yuborish",
+      "success": "Emailingizni tekshiring",
+      "successDesc": "Parolni tiklash havolasini emailingizga yubordik. Kiruvchi xabarlarni tekshiring.",
+      "backToLogin": "Kirishga qaytish",
+      "remembered": "Parolingizni esladingizmi?",
+      "loginLink": "Kirish"
+    }
+  },
+  "footer": {
+    "description": "Maqsadingizga erishish uchun AI-TOEFL Writing tekshiruvi.",
+    "links": {
+      "product": "Mahsulot",
+      "company": "Kompaniya",
+      "legal": "Huquqiy"
+    },
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "copyright": "© {year} TOEFLWrite. Barcha huquqlar himoyalangan."
+  }
+}

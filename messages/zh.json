@@ -1,0 +1,273 @@
+{
+  "common": {
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出",
+    "loading": "加载中...",
+    "error": "出错了",
+    "save": "保存",
+    "cancel": "取消",
+    "submit": "提交",
+    "back": "返回",
+    "next": "下一步",
+    "learnMore": "了解更多"
+  },
+  "nav": {
+    "home": "首页",
+    "check": "检查作文",
+    "topics": "题目",
+    "pricing": "价格",
+    "dashboard": "控制台"
+  },
+  "landing": {
+    "hero": {
+      "title": "7天准备好TOEFL写作",
+      "subtitle": "基于官方TOEFL评分标准的AI作文检查，即时反馈",
+      "cta": "免费检查作文",
+      "ctaSecondary": "查看价格",
+      "freeToTry": "免费试用",
+      "noCreditCard": "无需信用卡",
+      "instantResults": "即时结果"
+    },
+    "benefits": {
+      "title": "为什么选择TOEFLWrite？",
+      "instant": {
+        "title": "即时评分",
+        "description": "几秒钟内获得TOEFL写作预估分数"
+      },
+      "detailed": {
+        "title": "详细反馈",
+        "description": "了解具体需要改进的地方"
+      },
+      "progress": {
+        "title": "跟踪进度",
+        "description": "查看你的写作技能随时间提升"
+      }
+    },
+    "howItWorks": {
+      "title": "如何使用",
+      "step1": {
+        "title": "粘贴作文",
+        "description": "复制粘贴你的TOEFL作文"
+      },
+      "step2": {
+        "title": "AI分析",
+        "description": "我们的AI按官方标准评估作文"
+      },
+      "step3": {
+        "title": "提高分数",
+        "description": "按照个性化建议改进"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": {
+        "question": "评分准确吗？",
+        "answer": "我们的AI基于数千篇TOEFL作文训练。评分通常与官方分数相差2-3分。"
+      },
+      "q2": {
+        "question": "可以检查两种类型的作文吗？",
+        "answer": "是的！我们支持综合写作和独立写作，每种都有专门的评估标准。"
+      },
+      "q3": {
+        "question": "有多少次免费检查？",
+        "answer": "未注册1次。注册后3次免费。付费计划无限次。"
+      },
+      "q4": {
+        "question": "我的数据安全吗？",
+        "answer": "绝对安全。你的作文已加密，绝不会分享给第三方。"
+      }
+    },
+    "cta": {
+      "title": "准备好提高TOEFL写作了吗？",
+      "subtitle": "加入成千上万的学生",
+      "button": "免费开始"
+    }
+  },
+  "check": {
+    "title": "检查作文",
+    "subtitle": "粘贴TOEFL作文，获得即时AI分析",
+    "essayType": "作文类型",
+    "integrated": "综合写作",
+    "independent": "独立写作",
+    "placeholder": "在此粘贴你的TOEFL作文...\n\n建议至少150词以获得准确评分。",
+    "wordCount": "{count}词",
+    "submit": "检查作文",
+    "checking": "正在分析作文..."
+  },
+  "results": {
+    "title": "你的结果",
+    "subtitle": "已分析作文：{wordCount}词",
+    "overallScore": "总分",
+    "outOf": "满分30",
+    "breakdown": "分项得分",
+    "development": "内容发展",
+    "developmentDesc": "观点、例子和解释",
+    "organization": "组织结构",
+    "organizationDesc": "结构、过渡和逻辑",
+    "language": "语言运用",
+    "languageDesc": "词汇和句式多样性",
+    "mechanics": "语言规范",
+    "mechanicsDesc": "语法、拼写和标点",
+    "mistakes": "发现的错误",
+    "mistakesDesc": "需要改正的地方",
+    "improvements": "如何提高",
+    "improvementsDesc": "具体建议",
+    "strengths": "做得好的地方",
+    "strengthsDesc": "继续保持",
+    "original": "原文",
+    "correction": "修改",
+    "checkAnother": "检查另一篇作文",
+    "backToCheck": "返回检查",
+    "downloadPdf": "下载PDF",
+    "share": "分享",
+    "quickStats": "快速统计",
+    "wordCount": "字数",
+    "mistakesFound": "发现错误",
+    "strengthsIdentified": "优点",
+    "notFound": "未找到结果",
+    "notFoundDescription": "找不到此结果。可能已过期或被删除。",
+    "ctaTitle": "解锁完整反馈",
+    "ctaDescription": "注册查看详细分析和个性化建议",
+    "createAccount": "免费创建账号",
+    "viewPricing": "查看价格",
+    "unlock": {
+      "title": "解锁完整结果",
+      "description": "注册或订阅以查看详细反馈、错误分析和个性化改进建议。",
+      "cta": "创建免费账户",
+      "viewPricing": "查看价格方案",
+      "hasAccount": "已有账户？",
+      "login": "登录"
+    }
+  },
+  "pricing": {
+    "title": "简单透明的价格",
+    "subtitle": "选择适合你TOEFL备考的计划",
+    "free": {
+      "name": "免费",
+      "price": "$0",
+      "period": "永久",
+      "description": "试用",
+      "features": [
+        "3次作文检查",
+        "每次完整反馈",
+        "分项评分",
+        "基本建议"
+      ],
+      "cta": "开始使用"
+    },
+    "weekly": {
+      "name": "周付",
+      "price": "$7.99",
+      "period": "每周",
+      "description": "集中备考",
+      "features": [
+        "无限次检查",
+        "详细错误分析",
+        "进度跟踪",
+        "优先支持"
+      ],
+      "cta": "3天免费试用",
+      "popular": "最受欢迎"
+    },
+    "yearly": {
+      "name": "年付",
+      "price": "$29.99",
+      "period": "每年",
+      "description": "最佳性价比",
+      "features": [
+        "周付所有功能",
+        "节省70%",
+        "赠送TOEFL写作技巧PDF",
+        "优先支持"
+      ],
+      "cta": "3天免费试用",
+      "bestValue": "最超值"
+    },
+    "trial": "3天免费试用，随时取消",
+    "guarantee": "满意保证"
+  },
+  "dashboard": {
+    "title": "控制台",
+    "welcome": "欢迎回来，{name}！",
+    "stats": {
+      "checksRemaining": "剩余检查次数",
+      "totalChecks": "总检查次数",
+      "averageScore": "平均分",
+      "unlimited": "无限"
+    },
+    "history": {
+      "title": "检查历史",
+      "empty": "还没有检查过作文。开始第一次检查吧！",
+      "date": "日期",
+      "type": "类型",
+      "score": "分数",
+      "view": "查看"
+    }
+  },
+  "topics": {
+    "title": "练习题目",
+    "subtitle": "用真实TOEFL题目练习",
+    "filter": {
+      "all": "全部题目",
+      "integrated": "综合写作",
+      "independent": "独立写作"
+    },
+    "difficulty": {
+      "all": "全部难度",
+      "easy": "简单",
+      "medium": "中等",
+      "hard": "困难"
+    },
+    "startWriting": "开始写作",
+    "topicsCount": "共{count}个题目"
+  },
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "subtitle": "登录继续备考",
+      "email": "邮箱",
+      "password": "密码",
+      "submit": "登录",
+      "forgotPassword": "忘记密码？",
+      "noAccount": "没有账号？",
+      "signupLink": "注册"
+    },
+    "signup": {
+      "title": "创建账号",
+      "subtitle": "今天开始提高TOEFL写作",
+      "name": "姓名",
+      "email": "邮箱",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "submit": "创建账号",
+      "hasAccount": "已有账号？",
+      "loginLink": "登录",
+      "terms": "注册即表示同意我们的条款和隐私政策"
+    },
+    "forgotPassword": {
+      "title": "重置密码",
+      "subtitle": "输入您的邮箱，我们将发送重置链接",
+      "email": "邮箱",
+      "submit": "发送重置链接",
+      "success": "请查收邮件",
+      "successDesc": "我们已将密码重置链接发送到您的邮箱，请检查收件箱。",
+      "backToLogin": "返回登录",
+      "remembered": "记起密码了？",
+      "loginLink": "登录"
+    }
+  },
+  "footer": {
+    "description": "AI驱动的TOEFL写作检查，助你达成目标分数。",
+    "links": {
+      "product": "产品",
+      "company": "公司",
+      "legal": "法律"
+    },
+    "about": "关于我们",
+    "contact": "联系我们",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© {year} TOEFLWrite. 保留所有权利。"
+  }
+}

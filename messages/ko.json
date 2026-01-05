@@ -1,0 +1,273 @@
+{
+  "common": {
+    "login": "로그인",
+    "signup": "회원가입",
+    "logout": "로그아웃",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "save": "저장",
+    "cancel": "취소",
+    "submit": "제출",
+    "back": "뒤로",
+    "next": "다음",
+    "learnMore": "자세히 보기"
+  },
+  "nav": {
+    "home": "홈",
+    "check": "에세이 검사",
+    "topics": "주제",
+    "pricing": "요금제",
+    "dashboard": "대시보드"
+  },
+  "landing": {
+    "hero": {
+      "title": "7일 만에 TOEFL Writing 준비",
+      "subtitle": "공식 TOEFL 채점 기준에 기반한 AI 에세이 검사, 즉각적인 피드백",
+      "cta": "무료로 에세이 검사",
+      "ctaSecondary": "요금제 보기",
+      "freeToTry": "무료 체험",
+      "noCreditCard": "신용카드 불필요",
+      "instantResults": "즉시 결과"
+    },
+    "benefits": {
+      "title": "왜 TOEFLWrite인가요?",
+      "instant": {
+        "title": "즉각적인 점수",
+        "description": "몇 초 만에 TOEFL Writing 예상 점수를 받으세요"
+      },
+      "detailed": {
+        "title": "상세한 피드백",
+        "description": "정확히 무엇을 개선해야 하는지 알아보세요"
+      },
+      "progress": {
+        "title": "진도 추적",
+        "description": "시간이 지남에 따라 작문 실력 향상을 확인하세요"
+      }
+    },
+    "howItWorks": {
+      "title": "사용 방법",
+      "step1": {
+        "title": "에세이 붙여넣기",
+        "description": "TOEFL 에세이를 복사하여 붙여넣으세요"
+      },
+      "step2": {
+        "title": "AI 분석",
+        "description": "AI가 공식 TOEFL 기준으로 평가합니다"
+      },
+      "step3": {
+        "title": "점수 향상",
+        "description": "맞춤 제안을 따라 개선하세요"
+      }
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "q1": {
+        "question": "점수가 정확한가요?",
+        "answer": "저희 AI는 수천 개의 TOEFL 에세이로 학습되었습니다. 점수는 보통 공식 점수와 2-3점 차이입니다."
+      },
+      "q2": {
+        "question": "두 유형의 에세이 모두 검사할 수 있나요?",
+        "answer": "네! Integrated와 Independent Writing 모두 각각의 평가 기준으로 지원합니다."
+      },
+      "q3": {
+        "question": "무료 검사는 몇 번인가요?",
+        "answer": "비회원 1회. 가입 후 3회 무료. 유료 플랜은 무제한입니다."
+      },
+      "q4": {
+        "question": "제 데이터는 안전한가요?",
+        "answer": "물론입니다. 에세이는 암호화되며 제3자와 공유되지 않습니다."
+      }
+    },
+    "cta": {
+      "title": "TOEFL Writing 향상 준비되셨나요?",
+      "subtitle": "수천 명의 학생들과 함께하세요",
+      "button": "무료로 시작"
+    }
+  },
+  "check": {
+    "title": "에세이 검사",
+    "subtitle": "TOEFL 에세이를 붙여넣고 즉각적인 AI 분석을 받으세요",
+    "essayType": "에세이 유형",
+    "integrated": "Integrated Writing",
+    "independent": "Independent Writing",
+    "placeholder": "여기에 TOEFL 에세이를 붙여넣으세요...\n\n정확한 채점을 위해 최소 150단어를 권장합니다.",
+    "wordCount": "{count}단어",
+    "submit": "에세이 검사",
+    "checking": "에세이 분석 중..."
+  },
+  "results": {
+    "title": "결과",
+    "subtitle": "분석 완료: {wordCount}단어",
+    "overallScore": "총점",
+    "outOf": "30점 만점",
+    "breakdown": "항목별 점수",
+    "development": "전개",
+    "developmentDesc": "아이디어, 예시, 설명",
+    "organization": "구성",
+    "organizationDesc": "구조, 전환, 논리",
+    "language": "언어 사용",
+    "languageDesc": "어휘와 문장 다양성",
+    "mechanics": "문법/철자",
+    "mechanicsDesc": "문법, 철자, 구두점",
+    "mistakes": "발견된 오류",
+    "mistakesDesc": "수정이 필요한 부분",
+    "improvements": "개선 방법",
+    "improvementsDesc": "구체적인 제안",
+    "strengths": "잘한 점",
+    "strengthsDesc": "계속 유지하세요",
+    "original": "원문",
+    "correction": "수정",
+    "checkAnother": "다른 에세이 검사",
+    "backToCheck": "검사로 돌아가기",
+    "downloadPdf": "PDF 다운로드",
+    "share": "공유",
+    "quickStats": "빠른 통계",
+    "wordCount": "단어 수",
+    "mistakesFound": "발견된 오류",
+    "strengthsIdentified": "강점",
+    "notFound": "결과를 찾을 수 없음",
+    "notFoundDescription": "이 결과를 찾을 수 없습니다. 만료되었거나 삭제되었을 수 있습니다.",
+    "ctaTitle": "전체 피드백 잠금 해제",
+    "ctaDescription": "가입하여 상세 분석과 맞춤 제안을 확인하세요",
+    "createAccount": "무료 계정 만들기",
+    "viewPricing": "요금제 보기",
+    "unlock": {
+      "title": "전체 결과 잠금 해제",
+      "description": "회원가입 또는 구독하여 상세한 피드백, 실수 분석 및 개인화된 개선 제안을 확인하세요.",
+      "cta": "무료 계정 만들기",
+      "viewPricing": "가격 정책 보기",
+      "hasAccount": "이미 계정이 있으신가요?",
+      "login": "로그인"
+    }
+  },
+  "pricing": {
+    "title": "간단하고 투명한 요금제",
+    "subtitle": "TOEFL 준비에 맞는 플랜을 선택하세요",
+    "free": {
+      "name": "무료",
+      "price": "$0",
+      "period": "영구",
+      "description": "체험용",
+      "features": [
+        "3회 에세이 검사",
+        "매 검사 전체 피드백",
+        "항목별 점수",
+        "기본 개선 팁"
+      ],
+      "cta": "시작하기"
+    },
+    "weekly": {
+      "name": "주간",
+      "price": "$7.99",
+      "period": "주당",
+      "description": "집중 준비",
+      "features": [
+        "무제한 에세이 검사",
+        "상세 오류 분석",
+        "진도 추적",
+        "우선 지원"
+      ],
+      "cta": "3일 무료 체험",
+      "popular": "인기"
+    },
+    "yearly": {
+      "name": "연간",
+      "price": "$29.99",
+      "period": "연당",
+      "description": "최고의 가치",
+      "features": [
+        "주간 플랜의 모든 기능",
+        "70% 절약",
+        "보너스: TOEFL 작문 팁 PDF",
+        "우선 지원"
+      ],
+      "cta": "3일 무료 체험",
+      "bestValue": "최고의 가치"
+    },
+    "trial": "3일 무료 체험, 언제든 취소",
+    "guarantee": "만족 보장"
+  },
+  "dashboard": {
+    "title": "대시보드",
+    "welcome": "다시 오신 것을 환영합니다, {name}님!",
+    "stats": {
+      "checksRemaining": "남은 검사 횟수",
+      "totalChecks": "총 검사 횟수",
+      "averageScore": "평균 점수",
+      "unlimited": "무제한"
+    },
+    "history": {
+      "title": "검사 기록",
+      "empty": "아직 검사한 에세이가 없습니다. 첫 검사를 시작하세요!",
+      "date": "날짜",
+      "type": "유형",
+      "score": "점수",
+      "view": "보기"
+    }
+  },
+  "topics": {
+    "title": "연습 주제",
+    "subtitle": "실제 TOEFL 스타일 주제로 연습",
+    "filter": {
+      "all": "모든 주제",
+      "integrated": "Integrated",
+      "independent": "Independent"
+    },
+    "difficulty": {
+      "all": "모든 레벨",
+      "easy": "쉬움",
+      "medium": "보통",
+      "hard": "어려움"
+    },
+    "startWriting": "작성 시작",
+    "topicsCount": "{count}개 주제"
+  },
+  "auth": {
+    "login": {
+      "title": "다시 오신 것을 환영합니다",
+      "subtitle": "로그인하여 준비를 계속하세요",
+      "email": "이메일",
+      "password": "비밀번호",
+      "submit": "로그인",
+      "forgotPassword": "비밀번호를 잊으셨나요?",
+      "noAccount": "계정이 없으신가요?",
+      "signupLink": "회원가입"
+    },
+    "signup": {
+      "title": "계정 만들기",
+      "subtitle": "오늘부터 TOEFL Writing 향상 시작",
+      "name": "이름",
+      "email": "이메일",
+      "password": "비밀번호",
+      "confirmPassword": "비밀번호 확인",
+      "submit": "계정 만들기",
+      "hasAccount": "이미 계정이 있으신가요?",
+      "loginLink": "로그인",
+      "terms": "가입하면 이용약관 및 개인정보 처리방침에 동의하게 됩니다"
+    },
+    "forgotPassword": {
+      "title": "비밀번호 재설정",
+      "subtitle": "이메일을 입력하시면 재설정 링크를 보내드립니다",
+      "email": "이메일",
+      "submit": "재설정 링크 보내기",
+      "success": "이메일을 확인하세요",
+      "successDesc": "비밀번호 재설정 링크를 이메일로 보냈습니다. 받은 편지함을 확인해 주세요.",
+      "backToLogin": "로그인으로 돌아가기",
+      "remembered": "비밀번호가 기억나셨나요?",
+      "loginLink": "로그인"
+    }
+  },
+  "footer": {
+    "description": "목표 점수 달성을 위한 AI 기반 TOEFL Writing 검사기.",
+    "links": {
+      "product": "제품",
+      "company": "회사",
+      "legal": "법적 고지"
+    },
+    "about": "소개",
+    "contact": "문의",
+    "privacy": "개인정보 처리방침",
+    "terms": "이용약관",
+    "copyright": "© {year} TOEFLWrite. All rights reserved."
+  }
+}
